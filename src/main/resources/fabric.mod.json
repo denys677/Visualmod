@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "visualsmod",
+  "version": "${version}",
+  "name": "Visuals Menu",
+  "description": "Меню візуалів: крит при стрибку, небо, туман, FPS-буст.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.visuals.mod.VisualsMod"] },
+  "mixins": ["visualsmod.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
