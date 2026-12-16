@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.visuals.mod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["SkyMixin", "FogMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
